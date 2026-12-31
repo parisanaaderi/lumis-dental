@@ -1,1 +1,11 @@
-node_modules\n.next\nout\n.env*\n.vercel\n.DS_Store\n*.log\n
+node_modules
+.next
+out
+.env*
+.vercel
+.DS_Store
+*.log
+
+# Generated TypeScript files
+next-env.d.ts
+*.tsbuildinfo
